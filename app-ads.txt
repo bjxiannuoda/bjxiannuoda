@@ -1,0 +1,6 @@
+# Beijing Xiannuoda Commerce And Trade Co., Ltd.
+# app-ads.txt for Mobile Applications
+# Website: bjxiannuoda.com
+
+# This file will be updated with ad network configurations
+# For Google AdMob and other advertising platforms
